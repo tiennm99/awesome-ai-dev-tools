@@ -70,11 +70,11 @@ and is then dropped by the next daily run, so check the count before opening a P
 ### The list holds about 100 entries
 
 The target is a "Top 100": keep the list at about 100 entries. When a new tool
-qualifies and the list is already full, add it only if it is more interesting
-than the weakest current entry, and remove that entry in the same change. The
-weakest entry is the least interesting one: low or flat stars, a narrow niche,
-or a near-duplicate of a stronger tool. A removed entry's star history stays
-in `data/history.jsonl` until it ages out of the one-year retention window.
+qualifies and the list is already full, add it only if it has more stars than
+the lowest-starred current entry, and remove that entry in the same change.
+Stars are the only measure: a tool that overlaps with one already listed is
+still welcome. A removed entry's star history stays in `data/history.jsonl`
+until it ages out of the one-year retention window.
 
 Maintenance requirements apply to every entry equally: no push in 6 months means
 removal, and the daily run warns past 3 months.
