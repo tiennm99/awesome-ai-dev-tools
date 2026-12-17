@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T01:51:33.047670431Z",
+  "fetchedAt": "2026-12-17T02:00:00.686412878Z",
   "repos": {
     "1jehuang/jcode": {
       "nameWithOwner": "1jehuang/jcode",
@@ -31,7 +31,7 @@
     "BloopAI/vibe-kanban": {
       "nameWithOwner": "BloopAI/vibe-kanban",
       "url": "https://github.com/BloopAI/vibe-kanban",
-      "stars": 29022,
+      "stars": 29023,
       "language": "Rust",
       "pushedAt": "2026-12-05T10:39:54Z",
       "description": "Kanban board that plans and runs Claude Code, Codex, Gemini CLI and other coding agents in isolated git worktrees",
@@ -85,7 +85,7 @@
     "Kilo-Org/kilocode": {
       "nameWithOwner": "Kilo-Org/kilocode",
       "url": "https://github.com/Kilo-Org/kilocode",
-      "stars": 28329,
+      "stars": 28330,
       "language": "TypeScript",
       "pushedAt": "2026-12-17T01:47:33Z",
       "description": "Open-source coding agent for VS Code, JetBrains, and the CLI that works with hundreds of models",
@@ -130,7 +130,7 @@
     "OpenHands/OpenHands": {
       "nameWithOwner": "OpenHands/OpenHands",
       "url": "https://github.com/OpenHands/OpenHands",
-      "stars": 95704,
+      "stars": 95708,
       "language": "TypeScript",
       "pushedAt": "2026-12-17T01:03:29Z",
       "description": "Agent Canvas, a self-hosted control center that runs OpenHands or other ACP agents locally, in Docker, or in the cloud",
@@ -150,7 +150,7 @@
       "url": "https://github.com/ParadevAI/Paradev",
       "stars": 17490,
       "language": "TypeScript",
-      "pushedAt": "2026-12-17T01:46:13Z",
+      "pushedAt": "2026-12-17T01:56:13Z",
       "description": "Desktop app that runs Claude Code, Codex, and other CLI agents in parallel, each in its own git worktree with review and previews",
       "archived": false
     },
@@ -184,9 +184,9 @@
     "QwenLM/qwen-code": {
       "nameWithOwner": "QwenLM/qwen-code",
       "url": "https://github.com/QwenLM/qwen-code",
-      "stars": 31422,
+      "stars": 31423,
       "language": "TypeScript",
-      "pushedAt": "2026-12-17T01:50:56Z",
+      "pushedAt": "2026-12-17T01:57:12Z",
       "description": "Open-source terminal coding agent with IDE and desktop integrations that works with hosted or local models",
       "archived": false
     },
@@ -202,7 +202,7 @@
     "SWE-agent/SWE-agent": {
       "nameWithOwner": "SWE-agent/SWE-agent",
       "url": "https://github.com/SWE-agent/SWE-agent",
-      "stars": 21000,
+      "stars": 21001,
       "language": "Python",
       "pushedAt": "2026-12-14T22:56:36Z",
       "description": "Research agent that lets a language model autonomously fix GitHub issues; superseded upstream by mini-swe-agent",
@@ -220,7 +220,7 @@
     "Tencent/LoopForge": {
       "nameWithOwner": "Tencent/LoopForge",
       "url": "https://github.com/Tencent/LoopForge",
-      "stars": 6779,
+      "stars": 6781,
       "language": "Go",
       "pushedAt": "2026-12-16T13:02:39Z",
       "description": "Self-hosted team workspace that runs Claude Code, Codex, CodeBuddy, and other agent CLIs in Docker sandboxes via chat or SOPs",
@@ -229,7 +229,7 @@
     "The-PR-Agent/pr-agent": {
       "nameWithOwner": "The-PR-Agent/pr-agent",
       "url": "https://github.com/The-PR-Agent/pr-agent",
-      "stars": 17101,
+      "stars": 17102,
       "language": "Python",
       "pushedAt": "2026-12-16T11:48:28Z",
       "description": "Pull request review agent for GitHub, GitLab, Bitbucket, and more, run as a CLI, GitHub Action, or webhook",
@@ -256,7 +256,7 @@
     "aaif-goose/goose": {
       "nameWithOwner": "aaif-goose/goose",
       "url": "https://github.com/aaif-goose/goose",
-      "stars": 57770,
+      "stars": 57771,
       "language": "Rust",
       "pushedAt": "2026-12-16T22:54:57Z",
       "description": "Extensible open-source agent in Rust with a desktop app, CLI, and API that works with any LLM and MCP extensions",
@@ -276,7 +276,7 @@
       "url": "https://github.com/agent-of-empires/agent-of-empires",
       "stars": 5504,
       "language": "Rust",
-      "pushedAt": "2026-12-17T01:50:01Z",
+      "pushedAt": "2026-12-17T01:56:02Z",
       "description": "Session manager for coding agents on Linux and macOS, with a TUI, a web dashboard, worktrees, and optional containers",
       "archived": false
     },
@@ -292,16 +292,16 @@
     "anomalyco/opencode": {
       "nameWithOwner": "anomalyco/opencode",
       "url": "https://github.com/anomalyco/opencode",
-      "stars": 233591,
+      "stars": 233593,
       "language": "Rust",
-      "pushedAt": "2026-12-17T01:47:56Z",
+      "pushedAt": "2026-12-17T01:59:33Z",
       "description": "Open-source coding agent with a terminal UI and desktop app that works with any model provider",
       "archived": false
     },
     "anthropics/claude-code": {
       "nameWithOwner": "anthropics/claude-code",
       "url": "https://github.com/anthropics/claude-code",
-      "stars": 159468,
+      "stars": 159469,
       "language": "TypeScript",
       "pushedAt": "2026-12-17T00:54:41Z",
       "description": "Anthropic's terminal coding agent that reads your codebase, edits files, runs commands, and handles git workflows",
@@ -319,7 +319,7 @@
     "can1357/oh-my-pi": {
       "nameWithOwner": "can1357/oh-my-pi",
       "url": "https://github.com/can1357/oh-my-pi",
-      "stars": 41280,
+      "stars": 41281,
       "language": "TypeScript",
       "pushedAt": "2026-12-17T00:54:11Z",
       "description": "Terminal coding agent forked from Pi, with LSP and debugger (DAP) integration built in",
@@ -337,7 +337,7 @@
     "cline/cline": {
       "nameWithOwner": "cline/cline",
       "url": "https://github.com/cline/cline",
-      "stars": 72206,
+      "stars": 72207,
       "language": "TypeScript",
       "pushedAt": "2026-12-16T20:55:43Z",
       "description": "Open-source coding agent for your IDE, terminal, or desktop, with a headless CLI mode for CI",
@@ -382,7 +382,7 @@
     "coollabsio/jean": {
       "nameWithOwner": "coollabsio/jean",
       "url": "https://github.com/coollabsio/jean",
-      "stars": 1482,
+      "stars": 1483,
       "language": "TypeScript",
       "pushedAt": "2026-12-16T18:23:56Z",
       "description": "Desktop app and self-hosted server that runs Claude Code, Codex, OpenCode, and other coding agents in parallel in git worktrees",
@@ -400,7 +400,7 @@
     "deepseek-ai/deepseek-harness": {
       "nameWithOwner": "deepseek-ai/deepseek-harness",
       "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "stars": 296136,
+      "stars": 296138,
       "language": "TypeScript",
       "pushedAt": "2026-12-16T08:21:56Z",
       "description": "DeepSeek's official plugin-based agent harness (dsh), run through npx with a web UI",
@@ -418,9 +418,9 @@
     "earendil-works/pi": {
       "nameWithOwner": "earendil-works/pi",
       "url": "https://github.com/earendil-works/pi",
-      "stars": 127415,
+      "stars": 127417,
       "language": "TypeScript",
-      "pushedAt": "2026-12-17T01:39:11Z",
+      "pushedAt": "2026-12-17T01:58:32Z",
       "description": "Minimal, extensible terminal coding agent harness you customize with extensions, skills, and packages, with an SDK and RPC mode",
       "archived": false
     },
@@ -463,7 +463,7 @@
     "getpaseo/paseo": {
       "nameWithOwner": "getpaseo/paseo",
       "url": "https://github.com/getpaseo/paseo",
-      "stars": 28256,
+      "stars": 28258,
       "language": "TypeScript",
       "pushedAt": "2026-12-17T01:42:37Z",
       "description": "Self-hosted daemon for orchestrating Claude Code, Codex, OpenCode, and other agents, driven from desktop, mobile, web, or CLI",
@@ -501,14 +501,14 @@
       "url": "https://github.com/github/gh-aw",
       "stars": 5846,
       "language": "Go",
-      "pushedAt": "2026-12-17T01:51:16Z",
+      "pushedAt": "2026-12-17T01:59:42Z",
       "description": "GitHub CLI extension that runs coding agents in GitHub Actions from Markdown workflows, sandboxed with read-only defaults",
       "archived": false
     },
     "google-gemini/gemini-cli": {
       "nameWithOwner": "google-gemini/gemini-cli",
       "url": "https://github.com/google-gemini/gemini-cli",
-      "stars": 110020,
+      "stars": 110021,
       "language": "TypeScript",
       "pushedAt": "2026-12-17T01:16:32Z",
       "description": "Google's open-source terminal agent for Gemini models, for enterprise Gemini Code Assist users, with MCP support",
@@ -519,14 +519,14 @@
       "url": "https://github.com/gptme/gptme",
       "stars": 4511,
       "language": "Python",
-      "pushedAt": "2026-12-17T01:48:20Z",
+      "pushedAt": "2026-12-17T01:58:18Z",
       "description": "Terminal agent that writes code, runs shell and Python, and browses the web, with any provider or local models",
       "archived": false
     },
     "herdrdev/herdr": {
       "nameWithOwner": "herdrdev/herdr",
       "url": "https://github.com/herdrdev/herdr",
-      "stars": 55669,
+      "stars": 55670,
       "language": "Rust",
       "pushedAt": "2026-12-05T21:06:12Z",
       "description": "Terminal workspace that keeps Claude Code, Codex, and other agents running in persistent panes and flags the ones that are blocked",
@@ -564,7 +564,7 @@
       "url": "https://github.com/kodustech/kodus-ai",
       "stars": 1733,
       "language": "TypeScript",
-      "pushedAt": "2026-12-17T01:23:27Z",
+      "pushedAt": "2026-12-17T01:55:32Z",
       "description": "Self-hostable AI code review for pull requests on GitHub, GitLab, Bitbucket, Azure DevOps, and Forgejo, with any LLM",
       "archived": false
     },
@@ -591,7 +591,7 @@
       "url": "https://github.com/manaflow-ai/cmux",
       "stars": 29218,
       "language": "Swift",
-      "pushedAt": "2026-12-17T01:51:00Z",
+      "pushedAt": "2026-12-17T01:59:43Z",
       "description": "Ghostty-based macOS terminal with vertical tabs, agent notifications, and a scriptable in-app browser for running many coding agents",
       "archived": false
     },
@@ -616,7 +616,7 @@
     "milanglacier/minuet-ai.nvim": {
       "nameWithOwner": "milanglacier/minuet-ai.nvim",
       "url": "https://github.com/milanglacier/minuet-ai.nvim",
-      "stars": 1483,
+      "stars": 1484,
       "language": "Lua",
       "pushedAt": "2026-12-10T17:37:54Z",
       "description": "Neovim plugin for as-you-type code completion from cloud LLMs or local llama.cpp and Ollama servers",
@@ -643,9 +643,9 @@
     "multica-ai/multica": {
       "nameWithOwner": "multica-ai/multica",
       "url": "https://github.com/multica-ai/multica",
-      "stars": 60685,
+      "stars": 60688,
       "language": "Go",
-      "pushedAt": "2026-12-17T01:50:54Z",
+      "pushedAt": "2026-12-17T01:59:03Z",
       "description": "Self-hostable team workspace that assigns issues to Claude Code, Codex, OpenCode, and other coding agent CLIs across web and desktop",
       "archived": false
     },
@@ -679,7 +679,7 @@
     "onlook-dev/onlook": {
       "nameWithOwner": "onlook-dev/onlook",
       "url": "https://github.com/onlook-dev/onlook",
-      "stars": 28358,
+      "stars": 28359,
       "language": "TypeScript",
       "pushedAt": "2026-12-17T00:59:42Z",
       "description": "Open-source desktop design canvas that runs your real app and has your own Claude Code or Codex agent edit its code",
@@ -688,7 +688,7 @@
     "openai/codex": {
       "nameWithOwner": "openai/codex",
       "url": "https://github.com/openai/codex",
-      "stars": 138805,
+      "stars": 138806,
       "language": "Rust",
       "pushedAt": "2026-12-17T01:50:46Z",
       "description": "OpenAI's coding agent that runs locally in your terminal, with IDE extension and desktop app options",
@@ -697,7 +697,7 @@
     "openchamber/openchamber": {
       "nameWithOwner": "openchamber/openchamber",
       "url": "https://github.com/openchamber/openchamber",
-      "stars": 13786,
+      "stars": 13787,
       "language": "TypeScript",
       "pushedAt": "2026-12-16T22:51:56Z",
       "description": "Workspace for running and reviewing OpenCode agent sessions from desktop, web, VS Code, and mobile",
@@ -715,9 +715,9 @@
     "pingdotgg/t3code": {
       "nameWithOwner": "pingdotgg/t3code",
       "url": "https://github.com/pingdotgg/t3code",
-      "stars": 103003,
+      "stars": 103008,
       "language": "TypeScript",
-      "pushedAt": "2026-12-17T01:51:28Z",
+      "pushedAt": "2026-12-17T01:59:15Z",
       "description": "Control surface for coding agents already on your machine, such as Claude Code, Codex, and OpenCode, from desktop, web, or mobile",
       "archived": false
     },
@@ -733,7 +733,7 @@
     "slopus/happy": {
       "nameWithOwner": "slopus/happy",
       "url": "https://github.com/slopus/happy",
-      "stars": 25097,
+      "stars": 25098,
       "language": "Swift",
       "pushedAt": "2026-12-17T00:05:15Z",
       "description": "Mobile, web, and CLI client that runs Claude Code, Codex, and ACP agents on your own machine with end-to-end encrypted sync",
@@ -751,9 +751,9 @@
     "stablyai/orca": {
       "nameWithOwner": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
-      "stars": 189043,
+      "stars": 189074,
       "language": "TypeScript",
-      "pushedAt": "2026-12-17T01:51:13Z",
+      "pushedAt": "2026-12-17T01:59:35Z",
       "description": "Desktop agent development environment that runs Claude Code, Codex, or any CLI agent in parallel, each in its own git worktree",
       "archived": false
     },
@@ -816,7 +816,7 @@
       "url": "https://github.com/vercel-labs/fx",
       "stars": 4363,
       "language": "Zig",
-      "pushedAt": "2026-12-17T01:25:33Z",
+      "pushedAt": "2026-12-17T01:56:40Z",
       "description": "Minimal native coding agent CLI, scriptable with fx ask and drivable from editors over ACP",
       "archived": false
     },
@@ -832,7 +832,7 @@
     "wavetermdev/waveterm": {
       "nameWithOwner": "wavetermdev/waveterm",
       "url": "https://github.com/wavetermdev/waveterm",
-      "stars": 22840,
+      "stars": 22841,
       "language": "Go",
       "pushedAt": "2026-12-11T17:04:52Z",
       "description": "Cross-platform terminal with a built-in AI assistant that reads terminal output, plus durable SSH sessions and a graphical editor",
@@ -850,7 +850,7 @@
     "xai-org/grok-build": {
       "nameWithOwner": "xai-org/grok-build",
       "url": "https://github.com/xai-org/grok-build",
-      "stars": 28307,
+      "stars": 28309,
       "language": "Rust",
       "pushedAt": "2026-09-29T16:57:13Z",
       "description": "SpaceXAI's Grok Build terminal coding agent, a full-screen Rust TUI that also runs headless or inside editors over ACP",
@@ -868,7 +868,7 @@
     "zbirenbaum/copilot.lua": {
       "nameWithOwner": "zbirenbaum/copilot.lua",
       "url": "https://github.com/zbirenbaum/copilot.lua",
-      "stars": 4098,
+      "stars": 4099,
       "language": "Lua",
       "pushedAt": "2026-12-17T00:06:28Z",
       "description": "Lua rewrite of copilot.vim for Neovim, with a panel, inline suggestions and an API for other plugins",
