@@ -43,19 +43,21 @@ agents:
     description: "Extensible open-source agent in Rust with a desktop app, CLI, and API that works with any LLM and MCP extensions"
     tags: [terminal, desktop, byo-model, local-models, interactive, mcp, acp, community]
     notes: Moved to the Agentic AI Foundation (Linux Foundation)
-  - owner: mksglu
-    repo: context-mode
-    description: "Local plugin that keeps tool output out of the agent context window with sandboxed storage and FTS search"
-    tags: [terminal, editor-plugin, mcp, headless, community]
+  - owner: AntonOsika
+    repo: gpt-engineer
+    description: "CLI that generates a codebase from a natural-language spec and iterates on feedback; archived upstream"
+    tags: [terminal, byo-model, local-models, autonomous, community]
+    notes: Archived upstream (read-only); kept for historical significance
   - owner: SWE-agent
     repo: SWE-agent
     description: "Research agent that lets a language model autonomously fix GitHub issues; superseded upstream by mini-swe-agent"
     tags: [terminal, byo-model, autonomous, research, community]
     notes: Upstream recommends SWE-agent/mini-swe-agent instead
-  - owner: TabbyML
-    repo: tabby
-    description: "Self-hosted, on-premises AI coding assistant and open-source alternative to GitHub Copilot"
-    tags: [self-hosted, editor-plugin, local-models, interactive, community]
+  - owner: mksglu
+    repo: context-mode
+    description: "Plugin for coding agents that keeps tool output out of the context window, using a local sandbox and SQLite full-text search"
+    tags: [terminal, editor-plugin, mcp, community]
+    notes: "Source-available under the Elastic License 2.0."
   - owner: zed-industries
     repo: zed
     description: "Multiplayer code editor with a built-in agent panel that also hosts external agents over ACP"
