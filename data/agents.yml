@@ -53,10 +53,11 @@ agents:
     description: "Research agent that lets a language model autonomously fix GitHub issues; superseded upstream by mini-swe-agent"
     tags: [terminal, byo-model, autonomous, research, community]
     notes: Upstream recommends SWE-agent/mini-swe-agent instead
-  - owner: TabbyML
-    repo: tabby
-    description: "Self-hosted, on-premises AI coding assistant and open-source alternative to GitHub Copilot"
-    tags: [self-hosted, editor-plugin, local-models, interactive, community]
+  - owner: mksglu
+    repo: context-mode
+    description: "Plugin for coding agents that keeps tool output out of the context window, using a local sandbox and SQLite full-text search"
+    tags: [terminal, editor-plugin, mcp, community]
+    notes: "Source-available under the Elastic License 2.0."
   - owner: zed-industries
     repo: zed
     description: "Multiplayer code editor with a built-in agent panel that also hosts external agents over ACP"
