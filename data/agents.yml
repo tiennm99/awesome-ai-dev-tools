@@ -449,3 +449,7 @@ agents:
     repo: minuet-ai.nvim
     description: "Neovim plugin for as-you-type code completion from cloud LLMs or local llama.cpp and Ollama servers"
     tags: [editor-plugin, byo-model, local-models, interactive, community]
+  - owner: alookai
+    repo: alook
+    description: "Alook (alook.ai): open-source multiplayer AI team chat for teams, clients & local agents (Claude Code, Codex, OpenCode)"
+    tags: [desktop, web, byo-model, interactive, community]
